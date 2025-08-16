@@ -1,0 +1,80 @@
+table,
+th,
+td {
+
+  border: 1px solid black
+}
+
+.Birinci {
+  border: 1px solid #000;
+  width: 300px;
+  margin: 10px;
+}
+
+.ikinci {
+
+  border: 1px solid #000;
+  padding: 10px;
+  margin: 10px;
+}
+
+.ucuncu {
+  border: 1px solid #000;
+  margin: 10px;
+
+}
+
+.dorduncu {
+  border-style: dashed;
+  margin: 10px;
+}
+
+.besinci {
+  border-collapse: collapse;
+  text-align: center;
+  width: 400px;
+  height: 200px;
+  margin: 10px;
+}
+
+.altinci {
+  border-collapse: collapse;
+  margin: 10px;
+  width: 300px;
+  height: 150px;
+}
+
+.yeddinci {
+  border-collapse: collapse;
+  text-align: center;
+  margin: 10px;
+  width: 450px;
+  height: 150px;
+}
+
+.sekkizinci {
+  border: 5px solid #008a8d;
+  padding: 1px;
+  width: 350px;
+  margin: 10px;
+  text-align: center;
+
+}
+
+.doqquzuncu {
+  border: 1px solid #000;
+  width: 500px;
+  height: 250px;
+  margin: 10px;
+  text-align: center;
+
+}
+
+.onuncu {
+  border-collapse: collapse;
+  border: 5px solid #000;
+  margin: 10px;
+  text-align: center;
+  width: 650px;
+  height: 350px;
+}
